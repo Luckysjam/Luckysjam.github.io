@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to my Website!</title>
+  <link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+  <div class="main">
+
+    <div class="navbar">
+      <div class="icon">
+<div class="bluesechi">
+<img src="bluesechi.gif" alt="Bluesechi" width="200px">
+</div>
+<div class="bluesechi2">
+<img src="bluesechi2.gif" alt="Bluesechi2" width="200px" >
+</div>
+      </div>
+
+      <div class="home">
+        <section id="home">
+          <div class="menu">
+            <ul>
+              <h2 class="logo" style="text-shadow: 3px 3px 7px rgb(187, 181, 181);">MONDELO</h2>
+              
+              <li><a href="#home">HOME</a></li>
+              <li><a href="#about">ABOUT</a></li>
+              <li><a href="#service">SERVICE</a></li>
+              <li><a href="#design">DESIGN</a></li>
+              <li><a href="#contact">CONTACT</a></li>
+              
+          </div>
+
+          </ul>
+
+      </div>
+
+      <div class="INTRO-1">
+        <h1 style="text-shadow: 3px 3px 6px rgb(252, 243, 207); margin-bottom: -14%; margin-left: -5%;">WELCOME</h1><br>
+        <h1 class="TO" style="text-shadow: 3px 3px 6px rgb(252, 243, 207); margin-left: 32%;">TO</h1><br>
+        <h1 class="MY" style="text-shadow: 3px 3px 6px rgb(252, 243, 207); margin-top: -20%; margin-left: 30%;">MY</h1>
+        <br>
+        <h1 class="website" style="text-shadow: 3px 3px 6px rgb(252, 243, 207); margin-top: -20%">WEBSITE</h1>
+        <p class="ayee" style="font-family: Georgia; text-shadow: 3px 3px 6px rgb(252, 243, 207); margin-left: 90%;">
+          <br>Renier Ruiz E. Mondelo
+        </p>
+
+      </div>
+      <div class="about">
+      </div>
+
+    </div>
+  </div>
+  <div class="background1">
+    <div class="about">
+      <section id="about">
+
+        <h1 class="pec"
+          style="font-size: 23.5px; margin-top: 0%; margin-left: 0%; text-shadow: 2px 3px 6px rgb(228, 204, 204);">ABOUT
+          ME:<br>Hello! Im Renier Ruiz E. Mondelo and this is the about me section<br><br>Age: 17<br><br>Birthday:
+          09/07/2008<br><br>Hobbies: Playing Multiplayer Video games, watching animes, Skecthing, Working out in weekends/Tracking the foods I've eaten in a day, cleaning my surroundings and
+          especially myself because Im hygiene conscious.<br><br>Favorite Animes: Date a Live, Spy X Family, Saiki K,
+          Horimiya and more!</h1> <div class="tokisaki"> <img src="tokisaki.gif" alt="Tokisaki"> </div> <div class="eatin"> <img src="eatin.gif" alt="Eatin"> </div> <div class="anie"> <img src="anie.gif" alt="Anie"> </div>
+      </section>
+    </div>
+  </div>
+  <div class="posters">
+    <a target="_blank" href="https://www.crunchyroll.com/series/GYEX5E1G6/date-a-live?srsltid=AfmBOooGil4L0T-Iub9iHlqFON-vgfPHW7uMXU29-71mxuIrZ70egmkp"> <img src="datealive.jpg" alt="Datealive" class="gallery-item" onclick="openModal('modal1', 'Date A Live')" /></a>
+    <a target="_blank" href="https://www.crunchyroll.com/series/G4PH0WXVJ/spy-x-family?srsltid=AfmBOoq_6bSAPq8l0UMeOkQ_e4AcIGnj0MVm2JC8EWeG38UIpazzvQmK"> <img src="spyxfamily.jpg" alt="Spyxfamily" class="gallery-item" onclick="openModal('modal2', 'SpyXFamily')" /></a>
+    <a target="_blank" href="https://www.crunchyroll.com/series/GY8DVVD9Y/the-disastrous-life-of-saiki-k?srsltid=AfmBOoqdTithU3uO-zBOV5bHHCqxt89Hph5Q8CAZzOW0KvxswLo9PEhh"> <img src="saikik.jpg" alt="Saikik" class="gallery-item" onclick="openModal('modal3', 'Saiki K')" /></a>
+    <a target="_blank" href="https://www.crunchyroll.com/series/G9VHN9P43/horimiya?srsltid=AfmBOoq6sGXJ1pFk4h0r8HzcHPIpcze9WuhTvXu_PJSKW-I-iuL-OOYT"> <img src="horimiya.jpg" alt="Horimiya" class="gallery-item" onclick="openModal('modal4', 'Horimiya')" /></a>
+  </div>
+
+  <!-- FOR MODAL -->
+  <div id="modal1" class="modal">
+    <span class="close" onclick="closeModal('modal1')">&times;</span>
+    <img src="datealive.jpg" alt="Datealive" class="modal-content">
+    <div class="caption"></div>
+  </div>
+
+  <div id="modal2" class="modal">
+    <span class="close" onclick="closeModal('modal2')">&times;</span>
+    <img src="spyxfamily.jpg" alt="Spyxfamily" class="modal-content">
+    <div class="caption"></div>
+  </div>
+
+  <div id="modal3" class="modal">
+    <span class="close" onclick="closeModal('modal3')">&times;</span>
+    <img src="saikik.jpg" alt="Saikik" class="modal-content">
+    <div class="caption"></div>
+  </div>
+
+  <div id="modal4" class="modal">
+    <span class="close" onclick="closeModal('modal4')">&times;</span>
+    <img src="horimiya.jpg" alt="Horimiya" class="modal-content">
+    <div class="caption"></div>
+  </div>
+
+  <script>
+    function openModal(modalId, caption) {
+      let modal = document.getElementById(modalId);
+      modal.style.display = "flex";
+      modal.classList.add("show");
+      let message = modal.querySelector(".caption");
+      message.innerText = caption;
+    }
+
+    function closeModal(modalId) {
+      let modal = document.getElementById(modalId);
+      modal.classList.remove("show");
+      setTimeout(function () {
+        modal.style.display = "none";
+        modal.querySelector(".caption").innerText = "";
+      }, 300);
+    }
+  </script>
+  <br>
+  <br>
+  <div class="caption"></div>
+  </div>
+  <div class="service">
+    <section id="service">
+      <h3 style="font-size: 31px; margin-top: 0%; color:blanchedalmond; text-align: left;">SERVICE</h3>
+      <div class="bocchi"> <img src="bocchi.gif" alt="Bocchi"> </div>
+      <div class="container">
+      <a target="_blank" href="https://www.facebook.com/renier.e.mondelo">
+  <img src="ruizpfp.jpg" alt="Avatar" class="imagee">
+      </a>
+  <div class="overlay">Mondelo, Renier Ruiz E.</div>
+  </section>
+      
+      <h2 style="color: blanchedalmond; font-family: Georgia; font-size: medium;">I love to draw and express my ideas through sketching. It helps me show my feelings and creativity in a simple way. I can make sketches of Fictional characters, things, or any concept I imagine/Reference for inspiration. Drawing is something I enjoy doing during my free time. It’s my favorite way to pass time when Im not doing anything particular. I enjoy editing pictures and videos to make them look better. It helps me improve my creativity and attention to detail. I can edit school outputs to make them more presentable. I like turning simple content into something eye-catching. Editing allows me to express my artistic side in a modern way, and I like helping my classmates with their school projects. I can help in making designs, layouts, and organizing ideas. Working together makes learning more fun and easier. I always try to make every project creative and neat. Helping others gives me joy and teaches me teamwork.</h2>
+      <div class="duck"> <img src="duck.gif" alt="Duck"> </div> <div class="drawin"> <img src="drawin.gif" alt="Drawin"> </div>
+      </div>
+      <br>
+      <div class="design">
+        <section id="design">
+          <h3 style="font-size: 31px; margin-top: 5%; margin-left: 40px; color: rgb(252, 221, 176); text-shadow: 2px 2px 5px rgb(240, 199, 199);">DESIGN</h3>
+          <h3 style="color:blanchedalmond; margin-left: 3%; text-shadow: 2px 2px 5px rgb(240, 199, 199);">I usually start my designs by sketching my ideas on paper. I like using simple colors and clean layouts that look calm and nice. My inspiration comes from nature, people, and the things I see every day. Designing helps me share my thoughts in a creative way. I enjoy trying new styles and learning how to make my designs better. Each design I make shows a small part of who I am and what I love.</h3>
+          
+<script>
+function initComparisons() {
+  var x, i;
+  /*find all elements with an "overlay" class:*/
+  x = document.getElementsByClassName("img-comp-overlay");
+  for (i = 0; i < x.length; i++) {
+    /*once for each "overlay" element:
+    pass the "overlay" element as a parameter when executing the compareImages function:*/
+    compareImages(x[i]);
+  }
+  function compareImages(img) {
+    var slider, img, clicked = 0, w, h;
+    /*get the width and height of the img element*/
+    w = img.offsetWidth;
+    h = img.offsetHeight;
+    /*set the width of the img element to 50%:*/
+    img.style.width = (w / 2) + "px";
+    /*create slider:*/
+    slider = document.createElement("DIV");
+    slider.setAttribute("class", "img-comp-slider");
+    /*insert slider*/
+    img.parentElement.insertBefore(slider, img);
+    /*position the slider in the middle:*/
+    slider.style.top = (h / 2) - (slider.offsetHeight / 2) + "px";
+    slider.style.left = (w / 2) - (slider.offsetWidth / 2) + "px";
+    /*execute a function when the mouse button is pressed:*/
+    slider.addEventListener("mousedown", slideReady);
+    /*and another function when the mouse button is released:*/
+    window.addEventListener("mouseup", slideFinish);
+    /*or touched (for touch screens:*/
+    slider.addEventListener("touchstart", slideReady);
+    /*and released (for touch screens:*/
+    window.addEventListener("touchend", slideFinish);
+    function slideReady(e) {
+      /*prevent any other actions that may occur when moving over the image:*/
+      e.preventDefault();
+      /*the slider is now clicked and ready to move:*/
+      clicked = 1;
+      /*execute a function when the slider is moved:*/
+      window.addEventListener("mousemove", slideMove);
+      window.addEventListener("touchmove", slideMove);
+    }
+    function slideFinish() {
+      /*the slider is no longer clicked:*/
+      clicked = 0;
+    }
+    function slideMove(e) {
+      var pos;
+      /*if the slider is no longer clicked, exit this function:*/
+      if (clicked == 0) return false;
+      /*get the cursor's x position:*/
+      pos = getCursorPos(e)
+      /*prevent the slider from being positioned outside the image:*/
+      if (pos < 0) pos = 0;
+      if (pos > w) pos = w;
+      /*execute a function that will resize the overlay image according to the cursor:*/
+      slide(pos);
+    }
+    function getCursorPos(e) {
+      var a, x = 0;
+      e = (e.changedTouches) ? e.changedTouches[0] : e;
+      /*get the x positions of the image:*/
+      a = img.getBoundingClientRect();
+      /*calculate the cursor's x coordinate, relative to the image:*/
+      x = e.pageX - a.left;
+      /*consider any page scrolling:*/
+      x = x - window.pageXOffset;
+      return x;
+    }
+    function slide(x) {
+      /*resize the image:*/
+      img.style.width = x + "px";
+      /*position the slider:*/
+      slider.style.left = img.offsetWidth - (slider.offsetWidth / 2) + "px";
+    }
+  }
+}
+</script>
+<section class="compare">
+<div class="img-comp-container">
+  <div class="img-comp-img">
+    <img src="img_snow.jpg" width="315" height="250">
+  </div>
+  <div class="img-comp-img img-comp-overlay">
+  
+    <img src="img_forest.jpg" width="315" height="250">
+  </div>
+</div>
+</section>
+<script>
+/*Execute a function that will execute an image compare function for each element with the img-comp-overlay class:*/
+initComparisons();
+</script>
+<div class="kurukuru"> <img src="kurukuru.gif" alt="Kurukuru"> </div>
+<div class="kafka"> <img src="kafka.gif" alt="Kafka"> </div>
+
+          </section>
+          </div>
+          <div class="contact">
+            <section id="contact">
+              <h3 style="font-size: 31px; margin-top: 50px; margin-left: 40px; color: blanchedalmond; text-shadow: 2px 2px 5px rgb(240, 199, 199);">CONTACT</h3>
+              <h2 style="margin-left: 43.5%; position: absolute;  color:blanchedalmond;   text-shadow: 2px 2px 5px rgb(240, 199, 199);">My Socials</h2>
+              <div class="socials">
+              <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+              <a target="_blank" href="https://www.facebook.com/renier.e.mondelo" class="fa fa-facebook"></a>
+              <a target="_blank" href="https://www.youtube.com/@renierruizmondelo815" class="fa fa-youtube"></a>
+              <a target="_blank" href="https://www.tiktok.com/@sjam2ndacc?_t=ZS-90hyjYTaHnr&_r=1" class="fa fa-tumblr"></a>
+              <a target="_blank" href="https://ph.pinterest.com/renierruizm/" class="fa fa-pinterest"></a>
+              <a target="_blank" href="https://www.reddit.com/u/Charming_Form_8087/s/aJPs6qjRfP" class="fa fa-reddit"></a>
+              </div>
+              
+              <h2 style=" margin-left: 20px;  margin-top: 425px; color:blanchedalmond;   text-shadow: 2px 2px 5px rgb(240, 199, 199);">Mobile Number:</h2>
+              <h2 style=" margin-left: 20px;  margin-top: 20px; color:blanchedalmond;   text-shadow: 2px 2px 5px rgb(240, 199, 199);">+63 9166883998</h2>
+              <h2 style=" margin-left: 1002px;  margin-top: -91px; color:blanchedalmond;   text-shadow: 2px 2px 5px rgb(240, 199, 199);">Gmail:</h2>
+              <h2 style=" margin-left: 880px;  margin-top: -4px; color:blanchedalmond;   text-shadow: 2px 2px 5px rgb(240, 199, 199);">renierruizmondelo@gmail.com</h2>
+              <div class="momoi"><img src="momoi.gif" alt="Momoi"></div>
+              </section>
+              </div>
+
+
+</body>
+
+</html>
